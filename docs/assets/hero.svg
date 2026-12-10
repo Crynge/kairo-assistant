@@ -39,9 +39,9 @@
     <text x="36" y="158" fill="#E8E6F5" font-size="12.5">invoice to Priya is due, and</text>
     <text x="36" y="174" fill="#E8E6F5" font-size="12.5">your run streak is at 6 days.</text>
     <!-- user -->
-    <rect x="86" y="196" width="178" height="44" rx="16" fill="url(#brand)"/>
-    <text x="100" y="215" fill="#fff" font-size="12.5">Email Priya the invoice and</text>
-    <text x="100" y="231" fill="#fff" font-size="12.5">remind me Friday to follow up</text>
+    <rect x="70" y="196" width="194" height="44" rx="16" fill="url(#brand)"/>
+    <text x="84" y="215" fill="#fff" font-size="12.5">Email Priya the invoice and</text>
+    <text x="84" y="231" fill="#fff" font-size="12.5">remind me Friday to chase it</text>
     <!-- assistant -->
     <rect x="22" y="254" width="214" height="44" rx="16" fill="#1B1934"/>
     <text x="36" y="273" fill="#E8E6F5" font-size="12.5">Reminder set for Fri 10:00.</text>
