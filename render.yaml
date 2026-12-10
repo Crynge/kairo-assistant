@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: kairo
+    runtime: docker
+    rootDir: apps/server
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: kairo-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: KAIRO_ACCESS_TOKEN
+        generateValue: true
+      - key: KAIRO_SECRET
+        generateValue: true
+      - key: KAIRO_DATA_DIR
+        value: /data
+      - key: KAIRO_TIMEZONE
+        value: UTC
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_API_KEY
+        sync: false

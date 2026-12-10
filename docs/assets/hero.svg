@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E0B1F"/><stop offset="1" stop-color="#14123A"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D5BFF"/><stop offset="1" stop-color="#00C2FF"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6D5BFF" stop-opacity="0.45"/><stop offset="1" stop-color="#6D5BFF" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.45"/></filter>
+  </defs>
+  <rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+  <circle cx="860" cy="280" r="300" fill="url(#glow)"/>
+
+  <!-- Left: pitch -->
+  <g transform="translate(70,120)">
+    <text x="0" y="0" fill="#A99EFF" font-size="18" font-weight="600" letter-spacing="3">OPEN-SOURCE · ANY LLM · iOS + ANDROID</text>
+    <text x="0" y="64" fill="#fff" font-size="52" font-weight="800">Your AI chief of staff</text>
+    <text x="0" y="124" fill="#fff" font-size="52" font-weight="800">that never <tspan fill="url(#brand)">clocks out.</tspan></text>
+    <text x="0" y="178" fill="#B9B6D3" font-size="21">Plans, remembers, reminds and acts in the background,</text>
+    <text x="0" y="208" fill="#B9B6D3" font-size="21">and asks before anything leaves your phone.</text>
+    <g transform="translate(0,252)" font-size="16" font-weight="600">
+      <rect width="150" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="75" y="26" fill="#fff" text-anchor="middle">🧠 Memory</text>
+      <rect x="162" width="170" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="247" y="26" fill="#fff" text-anchor="middle">⏰ Proactive 24/7</text>
+      <rect x="344" width="168" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="428" y="26" fill="#fff" text-anchor="middle">🛡️ Approvals</text>
+      <rect y="52" width="150" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="75" y="78" fill="#fff" text-anchor="middle">🎙️ Voice</text>
+      <rect x="162" y="52" width="170" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="247" y="78" fill="#fff" text-anchor="middle">✉️ Email + web</text>
+      <rect x="344" y="52" width="168" height="40" rx="20" fill="#ffffff14" stroke="#ffffff30"/><text x="428" y="78" fill="#fff" text-anchor="middle">🔌 Webhooks</text>
+    </g>
+  </g>
+
+  <!-- Right: phone -->
+  <g transform="translate(720,30)" filter="url(#sh)">
+    <rect width="290" height="500" rx="44" fill="#000"/>
+    <rect x="10" y="10" width="270" height="480" rx="36" fill="#0B0A16"/>
+    <rect x="105" y="20" width="80" height="22" rx="11" fill="#000"/>
+    <text x="30" y="80" fill="#fff" font-size="22" font-weight="800">Kairo</text>
+    <circle cx="252" cy="73" r="6" fill="#2BD67B"/>
+    <!-- proactive brief -->
+    <text x="26" y="112" fill="#A99EFF" font-size="10" font-weight="700" letter-spacing="1.5">MORNING BRIEF</text>
+    <rect x="22" y="118" width="214" height="62" rx="16" fill="#1B1934"/>
+    <text x="36" y="140" fill="#E8E6F5" font-size="12.5">3 things today. Dentist at 4,</text>
+    <text x="36" y="158" fill="#E8E6F5" font-size="12.5">invoice to Priya is due, and</text>
+    <text x="36" y="174" fill="#E8E6F5" font-size="12.5">your run streak is at 6 days.</text>
+    <!-- user -->
+    <rect x="86" y="196" width="178" height="44" rx="16" fill="url(#brand)"/>
+    <text x="100" y="215" fill="#fff" font-size="12.5">Email Priya the invoice and</text>
+    <text x="100" y="231" fill="#fff" font-size="12.5">remind me Friday to follow up</text>
+    <!-- assistant -->
+    <rect x="22" y="254" width="214" height="44" rx="16" fill="#1B1934"/>
+    <text x="36" y="273" fill="#E8E6F5" font-size="12.5">Reminder set for Fri 10:00.</text>
+    <text x="36" y="289" fill="#E8E6F5" font-size="12.5">The email needs your OK:</text>
+    <!-- approval card -->
+    <rect x="22" y="310" width="242" height="106" rx="16" fill="#15132B" stroke="#6D5BFF" stroke-width="1.5"/>
+    <text x="36" y="332" fill="#FFB547" font-size="10" font-weight="700" letter-spacing="1.5">NEEDS APPROVAL · EXTERNAL</text>
+    <text x="36" y="354" fill="#fff" font-size="13" font-weight="700">Send email to priya@acme.co</text>
+    <text x="36" y="372" fill="#9C99B8" font-size="11.5">"Invoice #042 for November"</text>
+    <rect x="36" y="382" width="92" height="26" rx="13" fill="#6D5BFF"/><text x="82" y="399" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">Approve</text>
+    <rect x="136" y="382" width="80" height="26" rx="13" fill="none" stroke="#ffffff40"/><text x="176" y="399" fill="#fff" font-size="12" text-anchor="middle">Decline</text>
+    <!-- composer -->
+    <rect x="22" y="430" width="200" height="40" rx="20" fill="#1B1934"/>
+    <text x="40" y="455" fill="#77749A" font-size="13">Ask Kairo anything…</text>
+    <circle cx="246" cy="450" r="20" fill="url(#brand)"/>
+    <rect x="241" y="440" width="10" height="15" rx="5" fill="#fff"/><path d="M237 450a9 9 0 0 0 18 0" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+services:
+  kairo:
+    build: ./apps/server
+    container_name: kairo
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    env_file:
+      - ./apps/server/.env
+    environment:
+      KAIRO_DATA_DIR: /data
+    volumes:
+      - kairo-data:/data
+
+  # Optional: run a local model with Ollama and set LLM_PROVIDER=ollama,
+  # LLM_BASE_URL=http://ollama:11434/v1 in apps/server/.env
+  # ollama:
+  #   image: ollama/ollama
+  #   volumes:
+  #     - ollama:/root/.ollama
+
+volumes:
+  kairo-data:
+  # ollama:

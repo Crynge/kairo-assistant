@@ -1,0 +1,19 @@
+{
+  "name": "kairo-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source, self-hosted 24/7 AI assistant for iOS and Android that works with any LLM: memory, reminders, morning briefs, background tasks and approvals.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Crynge/kairo-assistant.git" },
+  "keywords": ["ai-assistant", "personal-ai", "ai-agent", "llm", "react-native", "expo", "self-hosted", "openai", "claude", "gemini", "ollama"],
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "setup": "npm --prefix apps/server ci && npm --prefix apps/mobile ci",
+    "dev:server": "npm --prefix apps/server run dev",
+    "dev:mobile": "npm --prefix apps/mobile start",
+    "build:server": "npm --prefix apps/server run build",
+    "start:server": "npm --prefix apps/server start",
+    "test": "npm --prefix apps/server test",
+    "check": "npm --prefix apps/server run typecheck && npm --prefix apps/server test && npm --prefix apps/server run build && npm --prefix apps/mobile run typecheck"
+  }
+}
