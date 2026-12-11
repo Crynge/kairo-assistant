@@ -43,6 +43,12 @@ Most AI apps are chat windows: they answer, then forget you exist until you open
 - 🔑 **Your keys, your data.** Plug in OpenAI, Claude, Gemini, Groq, OpenRouter, a local Ollama model or any OpenAI-compatible endpoint. Keys are encrypted at rest on *your* server and never stored on the phone.
 - 📱 **Native on iOS and Android.** One Expo / React Native codebase with voice input, spoken replies, push notifications and dark mode.
 
+### Who it's for
+
+- Self-hosters who want a personal AI assistant on their own server or Raspberry Pi, not another subscription.
+- People who want proactive reminders, a morning brief and background tasks — with approval before anything is sent or triggered.
+- Developers who want a readable, MIT-licensed React Native + Fastify agent codebase to fork and extend with their own tools.
+
 ## 🚀 Features
 
 | | Feature | What it does |
@@ -207,6 +213,28 @@ Push notifications need a real device and an EAS project ID (`eas init` adds it)
 
 Found a vulnerability? Please read [SECURITY.md](SECURITY.md).
 
+## ❓ FAQ
+
+### Can I self-host an AI assistant and use a local model?
+
+Yes. Run the server with Docker, on a VPS, or on a home server, and point it at a local Ollama model for a fully offline LLM — or bring OpenAI, Claude, Gemini, Groq, OpenRouter or any OpenAI-compatible endpoint. Keys are encrypted at rest on your server.
+
+### Does it work when the app is closed?
+
+That is the point. The scheduler lives on the server, so reminders, the morning brief, goal check-ins and background jobs run 24/7 and arrive as push notifications.
+
+### Will it send email or trigger automations without asking?
+
+Outward actions wait for approval by default. Every tool has a risk level, you choose an autonomy mode (Ask first, Balanced or Autopilot), and every action lands in an audit log.
+
+### Do I need to publish to the app stores to use it?
+
+No. Try it in Expo Go with `npm run dev:mobile`, or build your own installable app with EAS Build. Push notifications need a real device and an EAS project.
+
+### Where does my data live?
+
+In a SQLite file on your server, with secrets encrypted using AES-256-GCM. Memory is editable in the app, and Kairo forgets anything on request.
+
 ## 🗺️ Roadmap
 
 - [x] Provider-agnostic agent with tool use (11 providers)
@@ -242,3 +270,8 @@ npm run check    # server typecheck + tests + build, mobile typecheck
 <div align="center">
 <sub>If Kairo saves you time, a ⭐ helps others find it.</sub>
 </div>
+
+## Related projects
+
+- [toolgate](https://github.com/Crynge/toolgate) — a security gateway for MCP and AI agent tool calls.
+- [echotrace](https://github.com/Crynge/echotrace) — record, replay and regression-test AI agents in pytest.
